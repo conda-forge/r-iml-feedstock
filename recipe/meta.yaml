@@ -3,7 +3,7 @@
 
 package:
   name: r-iml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6d9b2ae714742369accccdeb0af6e40c95c1e6787a72def54ef7f758870e1765
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
